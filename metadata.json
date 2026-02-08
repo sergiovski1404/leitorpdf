@@ -1,0 +1,7 @@
+{
+  "name": "VoxReader AI",
+  "description": "Um leitor de PDF inteligente que transforma documentos técnicos e complexos em textos visualmente organizados e agradáveis, com narração em voz humana de alta fidelidade usando IA.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
